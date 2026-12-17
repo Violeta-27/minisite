@@ -1,6 +1,19 @@
 body {
     background-color: rgba(221, 160, 221, 0.5);
 }
-h1 {
+h1, h3 {
     color: darkorchid;
+}
+p {
+    color: darkorchid;
+}
+button {
+    background-color: deeppink;
+    color: lightpink;
+    padding: 10px;
+}
+.projecten {
+    width: 100%;
+    display: flex;
+    justify-content: space-between;
 }
