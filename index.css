@@ -17,3 +17,8 @@ button {
     display: flex;
     justify-content: space-between;
 }
+
+.muziek_afbeelding {
+    height: 400px;
+    width: auto;
+}
